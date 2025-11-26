@@ -1,0 +1,277 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Earbuds Flash Sale</title>
+  <style>
+    body{margin:0;font-family:Arial;background:#ffe600;text-align:center;}
+    .box{max-width:400px;margin:50px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.2);}
+    h1{color:#111;margin-top:0;}
+    .price{font-size:2.2em;color:#e60000;font-weight:bold;}
+    button{background:#111;color:#fff;border:none;padding:14px 28px;font-size:1.1em;border-radius:6px;cursor:pointer;}
+    button:hover{background:#333;}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Wireless Earbuds</h1>
+    <p class="price">₹1 299  <s>₹2 999</s></p>
+    <p>Noise-cancelling • 30 h battery • Free shipping</p>
+    <button onclick="alert('Redirecting to payment...')">Buy Now</button>
+  </div>
+</body>
+</html>
+
+<html>
+<head>
+  <title>Quick Card</title>
+</head>
+<body style="background:#f0f0f0; font-family:Arial;">
+  <h2>My First Card</h2>
+  <p>Today is <strong>26 Nov 2025</strong>.</p>
+  <p>Favorite emoji: 🚀</p>
+</body>
+</html>
+                   <!DOCTYPE html>
+<html>
+<head>
+  <title>Mini-Profile</title>
+  <style>
+    body{background:#111;color:#0f0;font-family:Verdana;text-align:center;padding-top:50px;}
+    h1{border-bottom:2px solid #0f0;display:inline-block;padding-bottom:5px;}
+  </style>
+</head>
+<body>
+  <h1>CodeName: Visitor</h1>
+  <p>Level: HTML Rookie</p>
+  <p>Status: <em>Learning...</em></p>
+</body>
+</html>
+                           <!DOCTYPE html>
+<html>
+<head>
+  <title>Mini-Profile</title>
+  <style>
+    body{background:#111;color:#0f0;font-family:Verdana;text-align:center;padding-top:50px;}
+    h1{border-bottom:2px solid #0f0;display:inline-block;padding-bottom:5px;}
+  </style>
+</head>
+<body>
+  <h1>CodeName: Visitor</h1>
+  <p>Level: HTML Rookie</p>
+  <p>Status: <em>Learning...</em></p>
+</body>
+</html>
+                  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Something Big Is Coming</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif;}
+    body{height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;text-align:center;padding:20px;}
+    .card{background:rgba(255,255,255,.1);padding:50px 40px;border-radius:16px;backdrop-filter:blur(10px);max-width:420px;width:100%;}
+    h1{font-size:2.4em;margin-bottom:12px;}
+    p{margin-bottom:25px;font-size:1.1em;opacity:.9;}
+    input[type=email]{width:100%;padding:14px 18px;border:none;border-radius:8px;font-size:1em;margin-bottom:15px;}
+    button{width:100%;padding:14px;border:none;border-radius:8px;background:#ffe600;color:#111;font-size:1.1em;font-weight:bold;cursor:pointer;transition:background .3s;}
+    button:hover{background:#ffd600;}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Launching Soon</h1>
+    <p>Be first in line—drop your email.</p>
+    <form onsubmit="event.preventDefault(); alert('Email saved: ' + this.email.value); this.reset();">
+      <input type="email" name="email" placeholder="your@email.com" required>
+      <button type="submit">Notify Me</button>
+    </form>
+  </div>
+</body>
+</html>
+// Love & Motivation Message API
+// Created by: YOUR NAME
+
+const express = require("express");
+const app = express();
+const PORT = 3000;
+
+// Messages database
+const messages = {
+    love: [
+        "You are the reason my heart beats faster.",
+        "Love is not what you say, it's what you do.",
+        "My world is better with you in it."
+    ],
+    motivation: [
+        "Success starts with a single step.",
+        "Work hard in silence, let your success make noise.",
+        "Believe you can, and you're halfway there."
+    ],
+    sad: [
+        "Sometimes it's okay to feel broken.",
+        "Tears are words the heart can't express.",
+        "Pain shapes a stronger version of you."
+    ],
+    funny: [
+        "I'm not lazy, I'm on energy-saving mode.",
+        "Why don't scientists trust atoms? Because they make everything up!",
+        "I tried to be normal… worst two minutes of my life."
+    ]
+};
+
+// Home route
+app.get("/", (req, res) => {
+    res.send("💖 Welcome to the Love & Motivation Message API");
+});
+
+// Get message by category
+app.get("/api/:type", (req, res) => {
+    const type = req.params.type.toLowerCase();
+    if (!messages[type]) {
+        return res.status(404).json({ error: "Category not found" });
+    }
+
+    const list = messages[type];
+    const randomMessage = list{
+  "name": "message-api",
+  "version": "1.0.0",
+  "description": "Love & Motivation Message API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}const express = require("express");
+const app = express();
+const PORT = 4000;
+
+const quotes = {
+    motivation: [
+        "Dream big, work hard, stay focused.",
+        "Great things never come from comfort zones.",
+        "Push yourself, no one is going to do it for you."
+    ],
+    attitude: [
+        "I don’t have an attitude problem. You have a perception problem.",
+        "My silence is my attitude.",
+        "I’m not special, I’m limited edition."
+    ],
+    success: [
+        "Success is not final; failure is not fatal.",
+        "Don't stop when you're tired. Stop when you’re done.",
+        "Success depends on the second effort."
+    ]
+};
+
+app.get("/", (req, res) => {
+    res.json({ message: "Welcome to Quotes API" });
+});
+
+app.get("/quotes/:category", (req, res) => {
+    const cat = req.params.category.toLowerCase();
+    if (!quotes[cat]) {
+        return res.status(404).json({ error: "Category not found" });
+    }
+
+    const list = quotes[cat];
+    const q = list[Math.floor(Math.random() * list.length)];
+
+    res.json({
+        category: cat,
+        quote: q
+    });
+});
+
+app.listen(PORT, () => {
+    console.log(`Quotes API running on http://localhost:${PORT}`);
+});const express = require("express");
+const app = express();
+const PORT = 5000;
+
+const jokes = [
+    "Why did the computer get cold? Because it forgot to close Windows!",
+    "I'm not lazy, I'm just on power-saving mode.",
+    "Why don’t skeletons fight? They don’t have the guts."
+];
+
+app.get("/", (req, res) => {
+    res.send("😂 Jokes API is running");
+});
+
+app.get("/joke", (req, res) => {
+    const j = jokes[Math.floor(Math.random() * jokes.length)];
+    res.json({ joke: j });
+});
+
+app.listen(PORT, () => {
+    console.log(`Jokes API running on http://localhost:${PORT}`);
+});const express = require("express");
+const app = express();
+const PORT = 6000;
+
+const facts = {
+    science: [
+        "Water expands when it freezes.",
+        "The human body contains enough carbon to fill 9,000 pencils.",
+        "Bananas are naturally radioactive."
+    ],
+    animals: [
+        "A tiger’s roar can be heard 3 km away.",
+        "Octopuses have three hearts.",
+        "A snail can sleep for 3 years."
+    ],
+    space: [
+        "Space is completely silent.",
+        "One day on Venus is longer than one year on Venus.",
+        "Neutron stars can rotate 600 times in a second."
+    ]
+};
+
+app.get("/", (req, res) => {
+    res.json({ message: "🌍 Welcome to Facts API" });
+});
+
+app.get("/facts/:topic", (req, res) => {
+    const t = req.params.topic.toLowerCase();
+    if (!facts[t]) {
+        return res.status(404).json({ error: "Topic not found" });
+    }
+
+    const list = facts[t];
+    const f = list[Math.floor(Math.random() * list.length)];
+
+    res.json({
+        topic: t,
+        fact: f
+    });
+});
+
+app.listen(PORT, () => {
+    console.log(`Facts API running on http://localhost:${PORT}`);
+});const express = require("express");
+const app = express();
+const PORT = 7000;
+
+const compliments = [
+    "You have a great sense of humor!",
+    "You're an amazing person!",
+    "Your smile can brighten anyone's day!",
+    "You are stronger than you think."
+];
+
+app.get("/", (req, res) => {
+    res.send("✨ Compliments API is active");
+});
+
+app.get("/compliment", (req, res) => {
+    const c = compliments[Math.floor(Math.random() * compliments.length)];
+    res.json({ compliment: c });
+});
+
+app.listen(PORT, () => {
+    console.log(`Complimen
+)ts API running at http://localhost:${PORT}`);
+});
